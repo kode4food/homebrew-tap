@@ -1,8 +1,8 @@
 class Toe < Formula
   desc "Modal terminal editor for Go development"
   homepage "https://github.com/kode4food/toe"
-  url "https://github.com/kode4food/toe/archive/refs/tags/v0.4.25.tar.gz"
-  sha256 "3ca46b9d120c669a34bf88f699539ffc3fbc5c76ef1ce819d8131c4b5a2a24ab"
+  url "https://github.com/kode4food/toe/archive/refs/tags/v0.4.26.tar.gz"
+  sha256 "a1afde10c839cacd938507ecdb075174c9555647c7745b29c33698dd5e80745b"
   license "MIT"
 
   depends_on "go" => :build
