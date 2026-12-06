@@ -1,5 +1,5 @@
 class Toe < Formula
-  desc "Modal terminal editor for Go development"
+  desc "Modal terminal editor for systems programming"
   homepage "https://github.com/kode4food/toe"
   url "https://github.com/kode4food/toe/archive/refs/tags/v0.4.27.tar.gz"
   sha256 "8b5dc906237f85289564758174249655390609c939abb14bcb366b9f240bd047"
